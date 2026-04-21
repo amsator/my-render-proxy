@@ -1,0 +1,15 @@
+{
+  "name": "my-render-proxy",
+  "version": "1.0.0",
+  "description": "HTTP/HTTPS proxy server for Render.com",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "http-proxy": "^1.18.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
